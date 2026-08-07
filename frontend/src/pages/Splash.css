@@ -1,0 +1,64 @@
+.splash {
+  height: 100vh;
+  width: 100vw;
+  background: radial-gradient(circle at 50% 30%, #1c1f2c 0%, #14161f 70%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.splash__lines {
+  position: absolute;
+  top: 18%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(560px, 80vw);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.splash__line {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--slate);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.splash__core {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 140px;
+  height: 140px;
+}
+
+.splash__ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1.5px solid transparent;
+  border-top-color: var(--amber);
+  border-right-color: var(--teal-soft);
+}
+
+.splash__wordmark {
+  font-size: 30px;
+  font-weight: 600;
+  color: var(--paper);
+  letter-spacing: -0.02em;
+}
+
+.splash__tagline {
+  margin-top: 28px;
+  color: var(--slate);
+  font-size: 14px;
+  letter-spacing: 0.01em;
+}
