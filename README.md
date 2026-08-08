@@ -18,15 +18,18 @@ The objective of this project is to build a full-stack summarization web applica
 
 ### Login / Register
 
-![Login / Register](image-4.png)
+
+![Login / Register](image-7.png)
 
 ### Dashboard (Text / PDF / Video Tabs)
 
+![Dashboard](image-3.png)
+![Dashboard](image-4.png)
 ![Dashboard](image-5.png)
 
 ### Summary History
 
-![Summary History](image-6.png)
+![Summary History](image-2.png)
 
 ## 💻 Technologies Used
 **Frontend**
