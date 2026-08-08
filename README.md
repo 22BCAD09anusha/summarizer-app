@@ -15,19 +15,18 @@ The objective of this project is to build a full-stack summarization web applica
 - 💻 **Modern Dashboard UI** – Tabbed interface (Text / PDF / Video) built with React
 
 ## 📸 Screenshots
-> Replace the images below with your own captures from `docs/screenshots/`.
 
-**Splash Screen**
-![Splash](docs/screenshots/splash.png)
+### Login / Register
 
-**Login / Register**
-![Login](docs/screenshots/login.png)
+![Login / Register](image-4.png)
 
-**Dashboard (Text / PDF / Video Tabs)**
-![Dashboard](docs/screenshots/dashboard.png)
+### Dashboard (Text / PDF / Video Tabs)
 
-**Summary History**
-![History](docs/screenshots/history.png)
+![Dashboard](image-5.png)
+
+### Summary History
+
+![Summary History](image-6.png)
 
 ## 💻 Technologies Used
 **Frontend**
