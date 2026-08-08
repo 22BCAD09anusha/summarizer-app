@@ -59,6 +59,18 @@
   padding: 40px 32px;
 }
 
+/* Ensure text inside the right panel is dark (on light background) */
+.auth__panel,
+.auth__card,
+.auth__card *:not(.btn-primary):not(.btn-primary *) {
+  color: var(--ink) !important;
+}
+
+.auth__card .btn-primary,
+.auth__card .btn-primary * {
+  color: var(--paper) !important;
+}
+
 .auth__card {
   width: 100%;
   max-width: 380px;
@@ -146,16 +158,27 @@
 }
 
 .auth__switch {
-  margin-top: 22px;
-  font-size: 13px;
+  margin-top: 18px;
+  font-size: 14px;
   color: #6b6f7d;
   text-align: center;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  row-gap: 8px;
+  column-gap: 12px;
 }
 
 .auth__switch a {
   color: var(--teal);
-  font-weight: 600;
+  font-weight: 700;
   text-decoration: none;
+  white-space: nowrap;
+}
+
+.auth__switch a:hover {
+  text-decoration: underline;
 }
 
 .spinner {
@@ -180,4 +203,42 @@
   .auth__brand {
     display: none;
   }
+}
+
+/* Profile page styles */
+.profile.page {
+  min-height: 100vh;
+  padding: 28px;
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.profile__form {
+  max-width: 920px;
+  margin: 0 auto 28px;
+  background: #0e1014;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+}
+
+.profile__form .field label {
+  color: #cfcfcf;
+}
+
+.profile__form .field input {
+  background: #fff;
+  color: var(--ink);
+  border: 1px solid #ddd8ca;
+}
+
+.profile h1 {
+  margin: 0 0 18px;
+  font-size: 28px;
+}
+
+.profile__form .btn-primary {
+  max-width: 240px;
+  margin: 12px auto 0;
+  display: block;
 }

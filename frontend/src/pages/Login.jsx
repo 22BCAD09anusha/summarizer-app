@@ -92,7 +92,10 @@ export default function Login() {
           </form>
 
           <p className="auth__switch">
-            New to Distill? <Link to="/register">Create an account</Link>
+            <span>
+              New to Distill? <Link to="/register">Create an account</Link>
+            </span>
+            <Link to="/forgot-password">Forgot password?</Link>
           </p>
         </motion.div>
       </div>

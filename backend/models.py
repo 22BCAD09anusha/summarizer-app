@@ -51,3 +51,17 @@ class Summary(db.Model):
             "summary_text": self.summary_text,
             "created_at": self.created_at.isoformat(),
         }
+
+
+class PasswordReset(db.Model):
+    __tablename__ = "password_resets"
+
+    id = db.Column(db.Integer, primary_key=True)
+    user_id = db.Column(db.Integer, db.ForeignKey("users.id"), nullable=False)
+    token = db.Column(db.String(255), unique=True, nullable=False, index=True)
+    created_at = db.Column(db.DateTime, default=datetime.utcnow)
+
+    user = db.relationship("User", backref="password_resets")
+
+    def is_expired(self, hours=1):
+        return (datetime.utcnow() - self.created_at).total_seconds() > hours * 3600

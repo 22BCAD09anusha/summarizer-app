@@ -1,4 +1,4 @@
-import { useNavigate } from "react-router-dom";
+import { useNavigate, Link } from "react-router-dom";
 
 export default function Navbar({ user }) {
   const navigate = useNavigate();
@@ -15,7 +15,9 @@ export default function Navbar({ user }) {
     <header className="navbar">
       <div className="navbar__brand display">Distill</div>
       <div className="navbar__right">
-        <span className="navbar__name">{user?.full_name}</span>
+        <Link to="/profile" className="navbar__profile-link">
+          <span className="navbar__name">{user?.full_name}</span>
+        </Link>
         <div className="navbar__avatar">{initial}</div>
         <button className="navbar__logout" onClick={logout}>
           Sign out
